@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Preparation Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <h2>🤖 AI Interview</h2>
+
+
+        <ul>
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#mock">Mock Interview</a></li>
+
+            <li><a href="#hr">HR Round</a></li>
+
+            <li><a href="#coding">Coding</a></li>
+
+            <li><a href="#performance">Performance</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+
+
+    <section id="home" class="hero">
+
+
+        <div class="hero-text">
+
+            <h1>
+                Prepare For Your <span>Dream Job</span>
+                With AI
+            </h1>
+
+
+            <p>
+                Practice mock interviews, solve coding challenges,
+                and improve your confidence with AI analysis.
+            </p>
+
+
+            <button id="startBtn">
+                Start Preparation
+            </button>
+
+
+        </div>
+
+
+
+        <div class="robot">
+
+            <img src="images/robot.png" alt="AI Robot">
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- Stats -->
+
+
+    <section class="stats">
+
+
+        <div class="card">
+            <h2>500+</h2>
+            <p>Interview Questions</p>
+        </div>
+
+
+        <div class="card">
+            <h2>100+</h2>
+            <p>Coding Challenges</p>
+        </div>
+
+
+        <div class="card">
+            <h2>95%</h2>
+            <p>Success Rate</p>
+        </div>
+
+
+    </section>
+
+
+
+    <!-- Mock Interview -->
+
+
+    <section id="mock">
+
+
+        <h1>
+            🎤 AI Mock Interview
+        </h1>
+
+
+        <div class="box">
+
+
+            <h3 id="question">
+                Click Next to Start Interview
+            </h3>
+
+
+            <textarea id="answer" placeholder="Write your answer here">
+</textarea>
+
+
+            <br>
+
+
+            <button onclick="nextQuestion()">
+                Next Question
+            </button>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- HR Section -->
+
+
+    <section id="hr">
+
+
+        <h1>
+            👨‍💼 HR Interview Practice
+        </h1>
+
+
+        <div class="box">
+
+
+            <h3 id="hrQuestion">
+                Click Start HR Round
+            </h3>
+
+
+            <textarea placeholder="Type your HR answer">
+</textarea>
+
+
+            <br>
+
+
+            <button onclick="nextHR()">
+                Next HR Question
+            </button>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- Coding Section -->
+
+
+    <section id="coding">
+
+
+        <h1>
+            💻 Coding Challenges
+        </h1>
+
+
+        <div class="cards">
+
+
+            <div class="challenge">
+
+                <h2>Easy</h2>
+
+                <p>
+                    Reverse a String
+                </p>
+
+            </div>
+
+
+
+            <div class="challenge">
+
+                <h2>Medium</h2>
+
+                <p>
+                    Find Duplicate Elements
+                </p>
+
+
+            </div>
+
+
+
+            <div class="challenge">
+
+
+                <h2>Hard</h2>
+
+
+                <p>
+                    Implement Binary Search
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- Performance -->
+
+
+    <section id="performance">
+
+
+        <h1>
+            📊 Your Performance
+        </h1>
+
+
+        <div class="progress">
+
+            HTML Knowledge
+
+            <div class="bar">
+                <div class="fill html"></div>
+            </div>
+
+
+            JavaScript
+
+            <div class="bar">
+                <div class="fill js"></div>
+            </div>
+
+
+            Communication
+
+            <div class="bar">
+                <div class="fill com"></div>
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <footer>
+
+        <p>
+            © 2026 AI Interview Platform
+        </p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
